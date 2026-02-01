@@ -1,0 +1,62 @@
+body {
+    background-color: rgb(254, 242, 206);
+    margin-top: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(237, 153, 104);
+  height: 600px;
+  width: 500px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(7,0,0,7.6);
+}
+
+h1 {
+  font-size: 40px;
+  padding: 15px;
+  color: rgb(4, 35, 160);
+}
+
+.card button {
+  margin-top: 10px;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: rgb(244, 247, 250);
+ 
+}
+#question {
+  font-size: 40px;
+  text-align: center;
+  color: rgb(1, 1, 0);
+}
+#options {
+  display: flex;
+  flex-direction: column;  
+  gap: 10px;
+}
+#options button:hover {
+  transform: scale(1.05);
+}
+
+#options button.selected {
+  background-color: #68bbd2; /* click ke baad permanent green */
+  color: white;
+  transition: 0.3s;
+}
+#nextBtn:hover {
+  transform: scale(1.1);
+  background: rgb(180, 241, 27);
+}
